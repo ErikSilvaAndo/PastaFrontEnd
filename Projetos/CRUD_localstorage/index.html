@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud utilizando LocalStorage</title>
+    <link rel="stylesheet" href="./src/assets/index.css">
+    <script src="./src/assets/crud.js" defer></script>
+</head>
+<body>
+    <div class="corpo">
+        <div class="titulo">
+            <h1>Cadastro de Contribuentes</h1>
+        </div>  
+        <form id="form-contribuinte">
+            <div>
+                <input type="text" id="nome" placeholder="Seu nome" required>
+            </div>
+            <div>
+                <input type="text" id="endereco" placeholder="Endereço" required>
+            </div>
+            <div>
+                <input type="number" id="cpf" placeholder="000.000.000-00" required>
+            </div>
+            <div>
+                <input type="tel" id="telefone" placeholder="00 00000-0000" required>
+            </div>
+            <div class="botao">
+                <button type="submit">Adicionar</button>
+            </div>
+        </form>
+        <ul id="lista-contribuinte"></ul>
+    </div>
+
+</body>
+</html>
